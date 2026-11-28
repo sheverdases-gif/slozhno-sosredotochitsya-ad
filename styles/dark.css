@@ -1,0 +1,9 @@
+:root.theme-dark {
+  --bg-color: #000028;
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --title-color: #db00ff;
+  --title-bg-color: #ff0070;
+  --title-text-color: #000028;
+  --bg-image: url("../images/cover-image-dark.png");
+}

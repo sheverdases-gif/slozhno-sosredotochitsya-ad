@@ -1,0 +1,18 @@
+:root {
+  /* Цвета тёмной темы (по умолчанию) */
+  --bg-color: #000028;
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --interface-color: #ff0070;
+  --title-shadow-color: #ff0070;
+  --rec-display: block;
+  --title-color: #db00ff;
+  --title-bg-color: #ff0070;
+  --title-text-color: #000028;
+  --bg-image: url("../images/cover-image-dark.png");
+
+  /* Шрифты */
+  --main-font: "IBM Plex Mono", monospace;
+  --main-font-size: 18px;
+  --main-line-height: 1.3;
+}
